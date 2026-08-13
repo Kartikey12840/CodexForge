@@ -15,6 +15,13 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="dark">
+      <head>
+        <meta
+          name="google-adsense-account"
+          content="ca-pub-6551680836130602"
+        />
+      </head>
+
       <body
         className={`${inter.className} bg-background text-foreground antialiased`}
       >
