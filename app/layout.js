@@ -1,7 +1,6 @@
 import './globals.css'
 
 import { Inter } from 'next/font/google'
-
 import Script from 'next/script'
 import { Toaster } from '@/components/ui/sonner'
 
@@ -16,7 +15,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className="dark">
-      <body className={`${inter.className} bg-background text-foreground antialiased`}>
+      <body
+        className={`${inter.className} bg-background text-foreground antialiased`}
+      >
         {children}
 
         <Toaster richColors position="top-center" />
@@ -24,7 +25,8 @@ export default function RootLayout({ children }) {
         <Script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6551680836130602"
-          crossOrigin="anonymous"/>
+          crossOrigin="anonymous"
+        />
       </body>
     </html>
   )
